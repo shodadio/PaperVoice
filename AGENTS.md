@@ -71,3 +71,12 @@ Right:
 > The repo now explains itself to a visitor and shows an MIT licence, so it looks
 > like a normal project if you share the link. Nothing for you to do.
 > I checked the live files; I did not view the rendered page in a browser.
+
+
+## New feature work: route before coding
+
+Before writing code for any new feature or non-trivial change, call the Matt Pocock
+Skills router `ask-matt` (the `matt_pocock_skills__skill_ask_matt` tool). Follow its
+recommended flow before starting implementation. This replaces recalling individual
+skills from memory; a trivial fix or a question needs no routing.
+

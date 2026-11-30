@@ -47,7 +47,7 @@ def create_app(
     @app.middleware("http")
     async def host_guard(request: Request, call_next):
         host = _host_only(request.headers.get("host", ""))
-        if host and host not in allow_hosts and not host.endswith(".local"):
+        if host and "*" not in allow_hosts and host not in allow_hosts and not host.endswith(".local"):
             return JSONResponse(
                 {"detail": f"Host '{host}' is not allowed. Start the server with --allow-host {host}."},
                 status_code=403,

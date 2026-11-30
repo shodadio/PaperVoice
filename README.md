@@ -121,6 +121,15 @@ launcher), `ABTOOL_KOKORO_DEVICE` (`mps` or `cpu` — the launchers already set 
 `PYTORCH_ENABLE_MPS_FALLBACK=1` that Metal needs, so `cpu` is the one worth trying if the
 GPU path misbehaves or you want to compare speeds).
 
+## Hosted deployment
+
+A Dockerfile is included for platforms that publish server apps. This hosted mode is for
+previewing only: anyone who can open the site can access the same library, uploaded books are
+sent to the server, and files under `/tmp` disappear when the server restarts. The macOS voice
+engine is unavailable in the container, and the neural Kokoro engine is not installed there, so
+its default narrator produces silence. Do not upload private books or use this as a production
+service.
+
 ## How it stays private
 
 The server binds to `127.0.0.1` unless you ask for `--lan`. In LAN mode every request needs
